@@ -1,0 +1,18 @@
+# Versions used for the first run (Python 3.12, RTX PRO 6000 Blackwell).
+# Blackwell needs CUDA >= 12.8 wheels:
+#   uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+lpips==0.1.4
+pylance==15.0.0
+pyarrow==27.0.0
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+fastapi==0.168.4
+uvicorn==0.58.0
+# required by model/blocks
+jaxtyping==0.3.11
+beartype==0.23.1
+einops==0.8.2
+# system: ffmpeg with libx264 (milestone videos), rclone with an [r2] remote in ~/.config/rclone/rclone.conf
