@@ -1,0 +1,3 @@
+[submodule "model/blocks"]
+	path = model/blocks
+	url = https://github.com/RealityShifts/Srivastava-book-of-Blocks
